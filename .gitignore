@@ -1,0 +1,13 @@
+# Private build script: keep it out of GitHub and out of Cloudflare deploy
+build.py
+**/build.py
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
